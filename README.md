@@ -1,8 +1,12 @@
 # eventor
+
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/eventor](https://github.com/rdkcentral/eventor).
+> Please open issues and pull requests there.
+
 A simple library to make the observer pattern simpler to implement.
 
-[![Build Status](https://github.com/xmidt-org/eventor/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/eventor/actions/workflows/ci.yml)
-[![codecov.io](https://codecov.io/gh/xmidt-org/eventor/branch/main/graph/badge.svg)](https://codecov.io/gh/xmidt-org/eventor)
 [![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/eventor/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/eventor.svg)](https://github.com/xmidt-org/eventor/releases)
 [![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/eventor)](https://pkg.go.dev/github.com/xmidt-org/eventor)

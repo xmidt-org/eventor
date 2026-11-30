@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/eventor instead.
 module github.com/xmidt-org/eventor
 
 go 1.21.0
